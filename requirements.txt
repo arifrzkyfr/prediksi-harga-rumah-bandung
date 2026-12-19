@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+numpy
+joblib
+# GANTI dengan versi yang sama persis dengan di Google Colab saat model disimpan:
+# jalankan di Colab:  import sklearn; print(sklearn.__version__)
+scikit-learn==1.6.1
