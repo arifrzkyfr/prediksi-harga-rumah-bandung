@@ -11,7 +11,7 @@ dan faktor mana yang paling berpengaruh?
 
 ## Data
 - Daftar harga rumah dijual di Kota Bandung (8 kolom: judul iklan, lokasi, kamar tidur, kamar mandi, carport, harga, luas tanah, luas bangunan).
-- Sumber: ISI_NAMA_DAN_LINK_DATASET_KAGGLE. File CSV tidak disertakan di repo ini; unduh dari sumber aslinya.
+- Sumber: https://www.kaggle.com/datasets/khaleeel347/harga-rumah-seluruh-kecamatan-di-kota-bandung. File CSV tidak disertakan di repo ini; unduh dari sumber aslinya.
 - **7.609 baris awal menjadi 5.946 baris** setelah pembersihan.
 - Data diambil sekitar April 2024 dan berisi **harga penawaran**, bukan harga transaksi.
 
