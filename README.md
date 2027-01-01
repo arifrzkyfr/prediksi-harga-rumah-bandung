@@ -3,7 +3,7 @@
 Proyek machine learning (regresi) untuk memperkirakan **harga penawaran** rumah dijual di Kota Bandung
 dari luas tanah, luas bangunan, jumlah kamar, dan kecamatan, lengkap dengan aplikasi demo Streamlit.
 
-**Demo:** ISI_LINK_DEMO_DI_SINI
+**Demo:** https://prediksi-harga-rumah-bandung-nzyntndcpkmwcque9pdkse.streamlit.app/
 
 ## Pertanyaan proyek
 Seberapa akurat harga penawaran rumah di Kota Bandung bisa diprediksi dari spesifikasi dasar dan lokasi,
